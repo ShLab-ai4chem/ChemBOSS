@@ -1,0 +1,30 @@
+{
+  "dataset_name": "buchwald_CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "source_file": "BO/run_dryexp.py",
+  "activated_module_candidates": [
+    "wo_data"
+  ],
+  "partition_method_candidates": [
+    "expert",
+    "llm_consensus_1_mim3_clusters",
+    "llm_consensus_2_mim3_clusters",
+    "llm_consensus_3_mim3_clusters",
+    "llm_consensus_4_mim3_clusters",
+    "llm_consensus_5_mim3_clusters",
+    "random_auto_clusters_1",
+    "random_auto_clusters_2",
+    "random_auto_clusters_3",
+    "random_auto_clusters_4",
+    "random_auto_clusters_5",
+    "rdkit_auto_clusters",
+    "single_varied_llm_6",
+    "single_varied_llm_7",
+    "single_varied_llm_8",
+    "single_varied_llm_9",
+    "single_varied_llm_10"
+  ],
+  "pseudo_method_candidates": [
+    "SFT_1.0"
+  ],
+  "kappa": "0.25"
+}

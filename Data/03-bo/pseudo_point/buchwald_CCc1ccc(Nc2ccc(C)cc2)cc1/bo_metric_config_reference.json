@@ -1,0 +1,22 @@
+{
+  "dataset_name": "buchwald_CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "source_file": "BO/run_dryexp.py",
+  "activated_module_candidates": [
+    "wo_both",
+    "wo_knowledge"
+  ],
+  "partition_method_candidates": [
+    "expert"
+  ],
+  "pseudo_method_candidates": [
+    "SFT_0.1",
+    "SFT_0.25",
+    "SFT_0.5",
+    "SFT_1.0",
+    "SFT_2.0",
+    "SFT_4.0",
+    "SFT_8.0",
+    "SFT_16.0"
+  ],
+  "kappa": "0.25"
+}

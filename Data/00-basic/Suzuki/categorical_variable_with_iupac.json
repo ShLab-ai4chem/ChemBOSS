@@ -1,0 +1,187 @@
+{
+  "Ligand": [
+    {
+      "common_name": "(5-diphenylphosphanyl-9,9-dimethylxanthen-4-yl)-diphenylphosphane",
+      "iupac_name": "(5-diphenylphosphanyl-9,9-dimethylxanthen-4-yl)-diphenylphosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "bis(ditert-butyl(cyclopenta-1,3-dien-1-yl)phosphane);iron(2+)",
+      "iupac_name": "bis(ditert-butyl(cyclopenta-1,3-dien-1-yl)phosphane);iron(2+)",
+      "status": "mapped"
+    },
+    {
+      "common_name": "triphenylphosphane",
+      "iupac_name": "triphenylphosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "dicyclohexyl-[2-[2,4,6-tri(propan-2-yl)phenyl]phenyl]phosphane",
+      "iupac_name": "dicyclohexyl-[2-[2,4,6-tri(propan-2-yl)phenyl]phenyl]phosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "tritert-butylphosphane",
+      "iupac_name": "tritert-butylphosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "bis(1-adamantyl)-butylphosphane",
+      "iupac_name": "bis(1-adamantyl)-butylphosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "tricyclohexylphosphane",
+      "iupac_name": "tricyclohexylphosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "1,1'-Bis(diphenylphosphino)ferrocene",
+      "iupac_name": "1,1'-Bis(diphenylphosphino)ferrocene",
+      "status": "mapped"
+    },
+    {
+      "common_name": "Nothing",
+      "iupac_name": "Nothing",
+      "status": "rule_based"
+    },
+    {
+      "common_name": "4-ditert-butylphosphanyl-N,N-dimethylaniline",
+      "iupac_name": "4-ditert-butylphosphanyl-N,N-dimethylaniline",
+      "status": "mapped"
+    },
+    {
+      "common_name": "dicyclohexyl-[2-(2,6-dimethoxyphenyl)phenyl]phosphane",
+      "iupac_name": "dicyclohexyl-[2-(2,6-dimethoxyphenyl)phenyl]phosphane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "tris(2-methylphenyl)phosphane",
+      "iupac_name": "tris(2-methylphenyl)phosphane",
+      "status": "mapped"
+    }
+  ],
+  "Base": [
+    {
+      "common_name": "potassium hydroxide",
+      "iupac_name": "potassium hydroxide",
+      "status": "mapped"
+    },
+    {
+      "common_name": "Nothing",
+      "iupac_name": "Nothing",
+      "status": "rule_based"
+    },
+    {
+      "common_name": "N,N-diethylethanamine",
+      "iupac_name": "N,N-diethylethanamine",
+      "status": "mapped"
+    },
+    {
+      "common_name": "tripotassium;phosphate",
+      "iupac_name": "tripotassium;phosphate",
+      "status": "mapped"
+    },
+    {
+      "common_name": "lithium 2-methylpropan-2-olate",
+      "iupac_name": "lithium 2-methylpropan-2-olate",
+      "status": "mapped"
+    },
+    {
+      "common_name": "cesium fluoride",
+      "iupac_name": "cesium fluoride",
+      "status": "mapped"
+    },
+    {
+      "common_name": "sodium hydroxide",
+      "iupac_name": "sodium hydroxide",
+      "status": "mapped"
+    },
+    {
+      "common_name": "sodium hydrogen carbonate",
+      "iupac_name": "sodium hydrogen carbonate",
+      "status": "mapped"
+    }
+  ],
+  "Electrophile": [
+    {
+      "common_name": "6-chloroquinoline",
+      "iupac_name": "6-chloroquinoline",
+      "status": "mapped"
+    },
+    {
+      "common_name": "6-iodoquinoline",
+      "iupac_name": "6-iodoquinoline",
+      "status": "mapped"
+    },
+    {
+      "common_name": "6-bromoquinoline",
+      "iupac_name": "6-bromoquinoline",
+      "status": "mapped"
+    },
+    {
+      "common_name": "quinolin-6-yl trifluoromethanesulfonate",
+      "iupac_name": "quinolin-6-yl trifluoromethanesulfonate",
+      "status": "mapped"
+    },
+    {
+      "common_name": "4-bromo-5-methyl-1-(oxan-2-yl)indazole",
+      "iupac_name": "4-bromo-5-methyl-1-(oxan-2-yl)indazole",
+      "status": "mapped"
+    }
+  ],
+  "Nucleophile": [
+    {
+      "common_name": "5-methyl-1-(oxan-2-yl)-4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)indazole",
+      "iupac_name": "5-methyl-1-(oxan-2-yl)-4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)indazole",
+      "status": "mapped"
+    },
+    {
+      "common_name": "potassium trifluoro(5-methyl-1-(tetrahydro-2H-pyran-2-yl)-1H-indazol-4-yl)borate",
+      "iupac_name": "potassium trifluoro(5-methyl-1-(tetrahydro-2H-pyran-2-yl)-1H-indazol-4-yl)borate",
+      "status": "mapped"
+    },
+    {
+      "common_name": "[5-methyl-1-(oxan-2-yl)indazol-4-yl]boronic acid",
+      "iupac_name": "[5-methyl-1-(oxan-2-yl)indazol-4-yl]boronic acid",
+      "status": "mapped"
+    },
+    {
+      "common_name": "6-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)quinoline",
+      "iupac_name": "6-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)quinoline",
+      "status": "mapped"
+    },
+    {
+      "common_name": "quinolin-6-ylboronic acid",
+      "iupac_name": "quinolin-6-ylboronic acid",
+      "status": "mapped"
+    },
+    {
+      "common_name": "potassium trifluoro(quinolin-6-yl)boranuide",
+      "iupac_name": "potassium trifluoro(quinolin-6-yl)boranuide",
+      "status": "mapped"
+    }
+  ],
+  "Solvent": [
+    {
+      "common_name": "methanol",
+      "iupac_name": "methanol",
+      "status": "mapped"
+    },
+    {
+      "common_name": "N,N-dimethylformamide",
+      "iupac_name": "N,N-dimethylformamide",
+      "status": "mapped"
+    },
+    {
+      "common_name": "oxolane",
+      "iupac_name": "oxolane",
+      "status": "mapped"
+    },
+    {
+      "common_name": "acetonitrile",
+      "iupac_name": "acetonitrile",
+      "status": "mapped"
+    }
+  ]
+}

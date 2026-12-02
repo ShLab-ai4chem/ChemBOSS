@@ -1,0 +1,33 @@
+{
+  "dataset_name": "Suzuki",
+  "source_file": "BO/run_dryexp.py",
+  "activated_module_candidates": [
+    "wo_data"
+  ],
+  "partition_method_candidates": [
+    "expert",
+    "llm_consensus_1",
+    "llm_consensus_2",
+    "llm_consensus_3",
+    "llm_consensus_4",
+    "llm_consensus_5",
+    "random_auto_clusters_1",
+    "random_auto_clusters_2",
+    "random_auto_clusters_3",
+    "random_auto_clusters_4",
+    "random_auto_clusters_5",
+    "rdkit_auto_clusters",
+    "single_fixed_llm_1",
+    "single_fixed_llm_2",
+    "single_fixed_llm_3",
+    "single_fixed_llm_4",
+    "single_fixed_llm_5"
+  ],
+  "pseudo_method_candidates": [
+    "SFT_0.5"
+  ],
+  "kappa": [
+    "0.01",
+    "0.1"
+  ]
+}

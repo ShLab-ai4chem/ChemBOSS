@@ -1,0 +1,65 @@
+{
+    "Catalyst": [
+        "[diphenyl-[(2S)-pyrrolidin-2-yl]methoxy]-trimethylsilane",
+        "[dinaphthalen-2-yl-[(2S)-pyrrolidin-2-yl]methoxy]-trimethylsilane",
+        "[diphenyl-[(2R)-pyrrolidin-2-yl]methoxy]-trimethylsilane",
+        "[dinaphthalen-2-yl-[(2R)-pyrrolidin-2-yl]methoxy]-trimethylsilane"
+    ],
+    "Aux_catalyst": [
+        "1-[3,5-bis(trifluoromethyl)phenyl]-3-[(S)-[(2S,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methyl]thiourea",
+        "1-[3,5-bis(trifluoromethyl)phenyl]-3-[(1S,2S)-2-(dimethylamino)cyclohexyl]thiourea",
+        "1-[(1R,2R)-2-(dimethylamino)-1,2-diphenylethyl]-3-[(1S)-1-naphthalen-1-ylethyl]thiourea",
+        "1-[3,5-bis(trifluoromethyl)phenyl]-3-[1-[2-[[3,5-bis(trifluoromethyl)phenyl]carbamothioylamino]naphthalen-1-yl]naphthalen-2-yl]thiourea",
+        "1-[3,5-bis(trifluoromethyl)phenyl]-3-[(1R,2R)-2-[[3,5-bis(trifluoromethyl)phenyl]carbamothioylamino]cyclohexyl]thiourea",
+        "(2S)-N-benzyl-2-[[3,5-bis(trifluoromethyl)phenyl]carbamothioylamino]-N,3,3-trimethylbutanamide",
+        "1-[(1S,2S)-2-[[3,5-bis(trifluoromethyl)phenyl]sulfonylamino]-1,2-diphenylethyl]-3-[(1R,2R)-2-(dimethylamino)cyclohexyl]thiourea",
+        "1-[(1R,2R)-2-(13-azapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaen-13-yl)-1,2-diphenylethyl]-3-[3,5-bis(trifluoromethyl)phenyl]thiourea",
+        "3-[[(1S,2S)-2-(13-azapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaen-13-yl)cyclohexyl]amino]-4-[[3,5-bis(trifluoromethyl)phenyl]methylamino]cyclobut-3-ene-1,2-dione",
+        "3-[3,5-bis(trifluoromethyl)anilino]-4-[[(1R,2R)-1,2-diphenyl-2-piperidin-1-ylethyl]amino]cyclobut-3-ene-1,2-dione",
+        "3-[[(1S,2S)-2-aminocyclohexyl]amino]-4-[3,5-bis(trifluoromethyl)anilino]cyclobut-3-ene-1,2-dione",
+        "3-[[3,5-bis(trifluoromethyl)phenyl]methylamino]-4-[[(S)-[(2S,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methyl]amino]cyclobut-3-ene-1,2-dione"
+    ],
+    "Solvent": [
+        "PhMe",
+        "PhCl",
+        "PhCF3",
+        "DME",
+        "1,4-Dioxane",
+        "MTBE",
+        "THF",
+        "DMA",
+        "EA",
+        "MeCN",
+        "PhCN",
+        "DCM",
+        "DCE",
+        "n-Hexane",
+        "Et2O",
+        "CHCl3",
+        "CCl4",
+        "Py",
+        "DMSO",
+        "xylenes",
+        "Me-THF"
+    ],
+    "Acid": [
+        "4-nitrophenol",
+        "phenol",
+        "4-chlorophenol",
+        "MES",
+        "PIPES",
+        "NaH2PO3",
+        "Na2HCit"
+    ],
+    "Additive": [
+        "nothing",
+        "4A MS",
+        "Ac2O"
+    ],
+    "Reaction Temp&Time": [
+        "25/24h",
+        "40/24h",
+        "60/8h",
+        "80/8h"
+    ]
+}

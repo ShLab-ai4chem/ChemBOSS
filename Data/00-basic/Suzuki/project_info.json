@@ -1,0 +1,8 @@
+{
+    "dataset_type": "dry",
+    "target": [
+        "Yield"
+    ],
+    "column_mapping": {
+    }
+}

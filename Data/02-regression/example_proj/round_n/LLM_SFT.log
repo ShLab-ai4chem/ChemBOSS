@@ -1,0 +1,507 @@
+INFO:root:_pre_no_dis : pretrain + sft w/o dis + concise prompt
+INFO:root:num of targets: 1
+INFO:root:names of targets: ['yield']
+INFO:root:Load model...
+INFO:root:LoRA configuring...
+INFO:root:Load data ...
+INFO:root:Train_batch_size: 24
+INFO:root:Training Epoch 1:
+INFO:root:Rank 0, Epoch 1:1/3-step, 	loss:652.0, 	pred_loss:652.0, 	distance_loss:0.0, 	runing time:1.5866968631744385s, 	left_time:0.0008814982573191325h 
+INFO:root:Rank 0, Epoch 1:2/3-step, 	loss:276.0, 	pred_loss:276.0, 	distance_loss:0.0, 	runing time:0.7071774005889893s, 	left_time:0.0003185936477449205h 
+INFO:root:Rank 0, Epoch 1:3/3-step, 	loss:206.0, 	pred_loss:206.0, 	distance_loss:0.0, 	runing time:0.45708775520324707s, 	left_time:0.0h 
+INFO:root:Evaluation ...
+INFO:root:Training Epoch 2:
+INFO:root:Rank 0, Epoch 2:1/3-step, 	loss:140.0, 	pred_loss:140.0, 	distance_loss:0.0, 	runing time:0.46891069412231445s, 	left_time:0.00026050594117906357h 
+INFO:root:Rank 0, Epoch 2:2/3-step, 	loss:144.0, 	pred_loss:144.0, 	distance_loss:0.0, 	runing time:0.46973538398742676s, 	left_time:0.00013036751084857516h 
+INFO:root:Rank 0, Epoch 2:3/3-step, 	loss:241.0, 	pred_loss:241.0, 	distance_loss:0.0, 	runing time:0.43446898460388184s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 2: 175.0
+INFO:root:Training Epoch 3:
+INFO:root:Rank 0, Epoch 3:1/3-step, 	loss:258.0, 	pred_loss:258.0, 	distance_loss:0.0, 	runing time:0.4621560573577881s, 	left_time:0.00025675336519877115h 
+INFO:root:Rank 0, Epoch 3:2/3-step, 	loss:288.0, 	pred_loss:288.0, 	distance_loss:0.0, 	runing time:0.46413111686706543s, 	left_time:0.00012865099642011854h 
+INFO:root:Rank 0, Epoch 3:3/3-step, 	loss:234.0, 	pred_loss:234.0, 	distance_loss:0.0, 	runing time:0.42404890060424805s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 3: 260.0
+INFO:root:Training Epoch 4:
+INFO:root:Rank 0, Epoch 4:1/3-step, 	loss:256.0, 	pred_loss:256.0, 	distance_loss:0.0, 	runing time:0.4853653907775879s, 	left_time:0.00026964743932088217h 
+INFO:root:Rank 0, Epoch 4:2/3-step, 	loss:330.0, 	pred_loss:330.0, 	distance_loss:0.0, 	runing time:0.4413459300994873s, 	left_time:0.00012870990567737155h 
+INFO:root:Rank 0, Epoch 4:3/3-step, 	loss:276.0, 	pred_loss:276.0, 	distance_loss:0.0, 	runing time:0.4208049774169922s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 4: 287.3333333333333
+INFO:root:Training Epoch 5:
+INFO:root:Rank 0, Epoch 5:1/3-step, 	loss:173.0, 	pred_loss:173.0, 	distance_loss:0.0, 	runing time:0.4602828025817871s, 	left_time:0.00025571266810099283h 
+INFO:root:Rank 0, Epoch 5:2/3-step, 	loss:221.0, 	pred_loss:221.0, 	distance_loss:0.0, 	runing time:0.4312477111816406s, 	left_time:0.00012382368246714273h 
+INFO:root:Rank 0, Epoch 5:3/3-step, 	loss:191.0, 	pred_loss:191.0, 	distance_loss:0.0, 	runing time:0.45887088775634766s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 5: 195.0
+INFO:root:Training Epoch 6:
+INFO:root:Rank 0, Epoch 6:1/3-step, 	loss:201.0, 	pred_loss:201.0, 	distance_loss:0.0, 	runing time:0.48137879371643066s, 	left_time:0.00026743266317579483h 
+INFO:root:Rank 0, Epoch 6:2/3-step, 	loss:141.0, 	pred_loss:141.0, 	distance_loss:0.0, 	runing time:0.4418830871582031s, 	left_time:0.0001282308167881436h 
+INFO:root:Rank 0, Epoch 6:3/3-step, 	loss:218.0, 	pred_loss:218.0, 	distance_loss:0.0, 	runing time:0.4257187843322754s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 6: 186.66666666666666
+INFO:root:Training Epoch 7:
+INFO:root:Rank 0, Epoch 7:1/3-step, 	loss:157.0, 	pred_loss:157.0, 	distance_loss:0.0, 	runing time:0.4509410858154297s, 	left_time:0.00025052282545301647h 
+INFO:root:Rank 0, Epoch 7:2/3-step, 	loss:165.0, 	pred_loss:165.0, 	distance_loss:0.0, 	runing time:0.46715641021728516s, 	left_time:0.00012751354111565483h 
+INFO:root:Rank 0, Epoch 7:3/3-step, 	loss:213.0, 	pred_loss:213.0, 	distance_loss:0.0, 	runing time:0.427105188369751s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 7: 178.33333333333334
+INFO:root:Training Epoch 8:
+INFO:root:Rank 0, Epoch 8:1/3-step, 	loss:215.0, 	pred_loss:215.0, 	distance_loss:0.0, 	runing time:0.4582860469818115s, 	left_time:0.0002546033594343397h 
+INFO:root:Rank 0, Epoch 8:2/3-step, 	loss:167.0, 	pred_loss:167.0, 	distance_loss:0.0, 	runing time:0.46520066261291504s, 	left_time:0.00012826204299926758h 
+INFO:root:Rank 0, Epoch 8:3/3-step, 	loss:113.5, 	pred_loss:113.5, 	distance_loss:0.0, 	runing time:0.41937756538391113s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 8: 165.16666666666666
+INFO:root:Training Epoch 9:
+INFO:root:Rank 0, Epoch 9:1/3-step, 	loss:156.0, 	pred_loss:156.0, 	distance_loss:0.0, 	runing time:0.48061442375183105s, 	left_time:0.0002670080131954617h 
+INFO:root:Rank 0, Epoch 9:2/3-step, 	loss:126.0, 	pred_loss:126.0, 	distance_loss:0.0, 	runing time:0.44003987312316895s, 	left_time:0.00012786865234374998h 
+INFO:root:Rank 0, Epoch 9:3/3-step, 	loss:191.0, 	pred_loss:191.0, 	distance_loss:0.0, 	runing time:0.42622804641723633s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 9: 157.66666666666666
+INFO:root:Training Epoch 10:
+INFO:root:Rank 0, Epoch 10:1/3-step, 	loss:167.0, 	pred_loss:167.0, 	distance_loss:0.0, 	runing time:0.4491417407989502s, 	left_time:0.0002495231893327501h 
+INFO:root:Rank 0, Epoch 10:2/3-step, 	loss:108.5, 	pred_loss:108.5, 	distance_loss:0.0, 	runing time:0.4641609191894531s, 	left_time:0.000126847591665056h 
+INFO:root:Rank 0, Epoch 10:3/3-step, 	loss:161.0, 	pred_loss:161.0, 	distance_loss:0.0, 	runing time:0.42392611503601074s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 10: 145.5
+INFO:root:Training Epoch 11:
+INFO:root:Rank 0, Epoch 11:1/3-step, 	loss:141.0, 	pred_loss:141.0, 	distance_loss:0.0, 	runing time:0.4799644947052002s, 	left_time:0.000266646941502889h 
+INFO:root:Rank 0, Epoch 11:2/3-step, 	loss:175.0, 	pred_loss:175.0, 	distance_loss:0.0, 	runing time:0.43978428840637207s, 	left_time:0.00012774288654327393h 
+INFO:root:Rank 0, Epoch 11:3/3-step, 	loss:109.5, 	pred_loss:109.5, 	distance_loss:0.0, 	runing time:0.425384521484375s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 11: 141.83333333333334
+INFO:root:Training Epoch 12:
+INFO:root:Rank 0, Epoch 12:1/3-step, 	loss:142.0, 	pred_loss:142.0, 	distance_loss:0.0, 	runing time:0.4461355209350586s, 	left_time:0.00024785306718614367h 
+INFO:root:Rank 0, Epoch 12:2/3-step, 	loss:182.0, 	pred_loss:182.0, 	distance_loss:0.0, 	runing time:0.43909716606140137s, 	left_time:0.0001229489843050639h 
+INFO:root:Rank 0, Epoch 12:3/3-step, 	loss:120.5, 	pred_loss:120.5, 	distance_loss:0.0, 	runing time:0.4505429267883301s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 12: 148.16666666666666
+INFO:root:Training Epoch 13:
+INFO:root:Rank 0, Epoch 13:1/3-step, 	loss:138.0, 	pred_loss:138.0, 	distance_loss:0.0, 	runing time:0.457186222076416s, 	left_time:0.0002539923455980089h 
+INFO:root:Rank 0, Epoch 13:2/3-step, 	loss:92.5, 	pred_loss:92.5, 	distance_loss:0.0, 	runing time:0.4660053253173828s, 	left_time:0.0001282210482491387h 
+INFO:root:Rank 0, Epoch 13:3/3-step, 	loss:107.5, 	pred_loss:107.5, 	distance_loss:0.0, 	runing time:0.4181962013244629s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 13: 112.66666666666667
+INFO:root:Training Epoch 14:
+INFO:root:Rank 0, Epoch 14:1/3-step, 	loss:69.5, 	pred_loss:69.5, 	distance_loss:0.0, 	runing time:0.4799201488494873s, 	left_time:0.00026662230491638185h 
+INFO:root:Rank 0, Epoch 14:2/3-step, 	loss:160.0, 	pred_loss:160.0, 	distance_loss:0.0, 	runing time:0.4328482151031494s, 	left_time:0.00012677338388231065h 
+INFO:root:Rank 0, Epoch 14:3/3-step, 	loss:140.0, 	pred_loss:140.0, 	distance_loss:0.0, 	runing time:0.4216575622558594s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 14: 123.16666666666667
+INFO:root:Training Epoch 15:
+INFO:root:Rank 0, Epoch 15:1/3-step, 	loss:101.0, 	pred_loss:101.0, 	distance_loss:0.0, 	runing time:0.48679208755493164s, 	left_time:0.0002704400486416287h 
+INFO:root:Rank 0, Epoch 15:2/3-step, 	loss:188.0, 	pred_loss:188.0, 	distance_loss:0.0, 	runing time:0.42383408546447754s, 	left_time:0.00012647585736380682h 
+INFO:root:Rank 0, Epoch 15:3/3-step, 	loss:93.5, 	pred_loss:93.5, 	distance_loss:0.0, 	runing time:0.4292151927947998s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 15: 127.5
+INFO:root:Training Epoch 16:
+INFO:root:Rank 0, Epoch 16:1/3-step, 	loss:124.0, 	pred_loss:124.0, 	distance_loss:0.0, 	runing time:0.48140835762023926s, 	left_time:0.0002674490875667996h 
+INFO:root:Rank 0, Epoch 16:2/3-step, 	loss:96.0, 	pred_loss:96.0, 	distance_loss:0.0, 	runing time:0.43025732040405273s, 	left_time:0.00012662023305892945h 
+INFO:root:Rank 0, Epoch 16:3/3-step, 	loss:73.0, 	pred_loss:73.0, 	distance_loss:0.0, 	runing time:0.42090368270874023s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 16: 97.66666666666667
+INFO:root:Training Epoch 17:
+INFO:root:Rank 0, Epoch 17:1/3-step, 	loss:77.5, 	pred_loss:77.5, 	distance_loss:0.0, 	runing time:0.4573485851287842s, 	left_time:0.000254082547293769h 
+INFO:root:Rank 0, Epoch 17:2/3-step, 	loss:85.5, 	pred_loss:85.5, 	distance_loss:0.0, 	runing time:0.43871426582336426s, 	left_time:0.00012445317374335394h 
+INFO:root:Rank 0, Epoch 17:3/3-step, 	loss:66.5, 	pred_loss:66.5, 	distance_loss:0.0, 	runing time:0.45154619216918945s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 17: 76.5
+INFO:root:Training Epoch 18:
+INFO:root:Rank 0, Epoch 18:1/3-step, 	loss:55.25, 	pred_loss:55.25, 	distance_loss:0.0, 	runing time:0.45720767974853516s, 	left_time:0.00025400426652696397h 
+INFO:root:Rank 0, Epoch 18:2/3-step, 	loss:51.75, 	pred_loss:51.75, 	distance_loss:0.0, 	runing time:0.4638190269470215s, 	left_time:0.00012792037592993842h 
+INFO:root:Rank 0, Epoch 18:3/3-step, 	loss:84.5, 	pred_loss:84.5, 	distance_loss:0.0, 	runing time:0.4193997383117676s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 18: 63.833333333333336
+INFO:root:Training Epoch 19:
+INFO:root:Rank 0, Epoch 19:1/3-step, 	loss:79.0, 	pred_loss:79.0, 	distance_loss:0.0, 	runing time:0.454115629196167s, 	left_time:0.0002522864606645372h 
+INFO:root:Rank 0, Epoch 19:2/3-step, 	loss:62.5, 	pred_loss:62.5, 	distance_loss:0.0, 	runing time:0.46653199195861816s, 	left_time:0.00012786772516038683h 
+INFO:root:Rank 0, Epoch 19:3/3-step, 	loss:74.5, 	pred_loss:74.5, 	distance_loss:0.0, 	runing time:0.4227142333984375s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 19: 72.0
+INFO:root:Training Epoch 20:
+INFO:root:Rank 0, Epoch 20:1/3-step, 	loss:70.0, 	pred_loss:70.0, 	distance_loss:0.0, 	runing time:0.45658040046691895s, 	left_time:0.0002536557780371772h 
+INFO:root:Rank 0, Epoch 20:2/3-step, 	loss:82.5, 	pred_loss:82.5, 	distance_loss:0.0, 	runing time:0.429826021194458s, 	left_time:0.00012311200300852456h 
+INFO:root:Rank 0, Epoch 20:3/3-step, 	loss:102.5, 	pred_loss:102.5, 	distance_loss:0.0, 	runing time:0.4515073299407959s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 20: 85.0
+INFO:root:Training Epoch 21:
+INFO:root:Rank 0, Epoch 21:1/3-step, 	loss:90.5, 	pred_loss:90.5, 	distance_loss:0.0, 	runing time:0.4568626880645752s, 	left_time:0.00025381260448031955h 
+INFO:root:Rank 0, Epoch 21:2/3-step, 	loss:37.5, 	pred_loss:37.5, 	distance_loss:0.0, 	runing time:0.44317173957824707s, 	left_time:0.00012500478161705863h 
+INFO:root:Rank 0, Epoch 21:3/3-step, 	loss:60.0, 	pred_loss:60.0, 	distance_loss:0.0, 	runing time:0.45478320121765137s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 21: 62.666666666666664
+INFO:root:Training Epoch 22:
+INFO:root:Rank 0, Epoch 22:1/3-step, 	loss:37.0, 	pred_loss:37.0, 	distance_loss:0.0, 	runing time:0.45670366287231445s, 	left_time:0.0002537242571512858h 
+INFO:root:Rank 0, Epoch 22:2/3-step, 	loss:81.0, 	pred_loss:81.0, 	distance_loss:0.0, 	runing time:0.4675416946411133s, 	left_time:0.00012836741076575385h 
+INFO:root:Rank 0, Epoch 22:3/3-step, 	loss:73.5, 	pred_loss:73.5, 	distance_loss:0.0, 	runing time:0.43740248680114746s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 22: 63.833333333333336
+INFO:root:Training Epoch 23:
+INFO:root:Rank 0, Epoch 23:1/3-step, 	loss:29.375, 	pred_loss:29.375, 	distance_loss:0.0, 	runing time:0.46092867851257324s, 	left_time:0.0002560714880625407h 
+INFO:root:Rank 0, Epoch 23:2/3-step, 	loss:64.0, 	pred_loss:64.0, 	distance_loss:0.0, 	runing time:0.6311526298522949s, 	left_time:0.00015167795949512058h 
+INFO:root:Rank 0, Epoch 23:3/3-step, 	loss:87.0, 	pred_loss:87.0, 	distance_loss:0.0, 	runing time:0.42368578910827637s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 23: 60.125
+INFO:root:Training Epoch 24:
+INFO:root:Rank 0, Epoch 24:1/3-step, 	loss:47.75, 	pred_loss:47.75, 	distance_loss:0.0, 	runing time:0.4498751163482666s, 	left_time:0.00024993062019348146h 
+INFO:root:Rank 0, Epoch 24:2/3-step, 	loss:61.25, 	pred_loss:61.25, 	distance_loss:0.0, 	runing time:0.44115543365478516s, 	left_time:0.00012375424305597943h 
+INFO:root:Rank 0, Epoch 24:3/3-step, 	loss:58.0, 	pred_loss:58.0, 	distance_loss:0.0, 	runing time:0.4492228031158447s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 24: 55.666666666666664
+INFO:root:Training Epoch 25:
+INFO:root:Rank 0, Epoch 25:1/3-step, 	loss:44.0, 	pred_loss:44.0, 	distance_loss:0.0, 	runing time:0.45919179916381836s, 	left_time:0.0002551065550910102h 
+INFO:root:Rank 0, Epoch 25:2/3-step, 	loss:77.5, 	pred_loss:77.5, 	distance_loss:0.0, 	runing time:0.4292783737182617s, 	left_time:0.00012339863512251113h 
+INFO:root:Rank 0, Epoch 25:3/3-step, 	loss:27.5, 	pred_loss:27.5, 	distance_loss:0.0, 	runing time:0.4518721103668213s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 25: 49.666666666666664
+INFO:root:Training Epoch 26:
+INFO:root:Rank 0, Epoch 26:1/3-step, 	loss:26.375, 	pred_loss:26.375, 	distance_loss:0.0, 	runing time:0.4566202163696289s, 	left_time:0.00025367789798312715h 
+INFO:root:Rank 0, Epoch 26:2/3-step, 	loss:53.0, 	pred_loss:53.0, 	distance_loss:0.0, 	runing time:0.4304211139678955s, 	left_time:0.0001232001847691006h 
+INFO:root:Rank 0, Epoch 26:3/3-step, 	loss:30.0, 	pred_loss:30.0, 	distance_loss:0.0, 	runing time:0.4546806812286377s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 26: 36.458333333333336
+INFO:root:Training Epoch 27:
+INFO:root:Rank 0, Epoch 27:1/3-step, 	loss:29.0, 	pred_loss:29.0, 	distance_loss:0.0, 	runing time:0.48415255546569824s, 	left_time:0.0002689736419253879h 
+INFO:root:Rank 0, Epoch 27:2/3-step, 	loss:25.5, 	pred_loss:25.5, 	distance_loss:0.0, 	runing time:0.44101715087890625s, 	left_time:0.0001284957925478617h 
+INFO:root:Rank 0, Epoch 27:3/3-step, 	loss:41.0, 	pred_loss:41.0, 	distance_loss:0.0, 	runing time:0.41849803924560547s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 27: 31.833333333333332
+INFO:root:Training Epoch 28:
+INFO:root:Rank 0, Epoch 28:1/3-step, 	loss:52.75, 	pred_loss:52.75, 	distance_loss:0.0, 	runing time:0.45807433128356934s, 	left_time:0.00025448573960198294h 
+INFO:root:Rank 0, Epoch 28:2/3-step, 	loss:48.0, 	pred_loss:48.0, 	distance_loss:0.0, 	runing time:0.46682047843933105s, 	left_time:0.00012845761246151394h 
+INFO:root:Rank 0, Epoch 28:3/3-step, 	loss:31.625, 	pred_loss:31.625, 	distance_loss:0.0, 	runing time:0.4178807735443115s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 28: 44.125
+INFO:root:Training Epoch 29:
+INFO:root:Rank 0, Epoch 29:1/3-step, 	loss:29.25, 	pred_loss:29.25, 	distance_loss:0.0, 	runing time:0.4570479393005371s, 	left_time:0.0002539155218336317h 
+INFO:root:Rank 0, Epoch 29:2/3-step, 	loss:32.75, 	pred_loss:32.75, 	distance_loss:0.0, 	runing time:0.4403555393218994s, 	left_time:0.00012463937203089395h 
+INFO:root:Rank 0, Epoch 29:3/3-step, 	loss:32.75, 	pred_loss:32.75, 	distance_loss:0.0, 	runing time:0.45049381256103516s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 29: 31.583333333333332
+INFO:root:Training Epoch 30:
+INFO:root:Rank 0, Epoch 30:1/3-step, 	loss:27.375, 	pred_loss:27.375, 	distance_loss:0.0, 	runing time:0.44751715660095215s, 	left_time:0.00024862064255608453h 
+INFO:root:Rank 0, Epoch 30:2/3-step, 	loss:20.875, 	pred_loss:20.875, 	distance_loss:0.0, 	runing time:0.44021177291870117s, 	left_time:0.0001232956846555074h 
+INFO:root:Rank 0, Epoch 30:3/3-step, 	loss:40.25, 	pred_loss:40.25, 	distance_loss:0.0, 	runing time:0.45092201232910156s, 	left_time:0.0h 
+INFO:root:Evaluation ...
+INFO:root:Training Epoch 31:
+INFO:root:Rank 0, Epoch 31:1/3-step, 	loss:23.25, 	pred_loss:23.25, 	distance_loss:0.0, 	runing time:0.4835360050201416s, 	left_time:0.0002686311139000787h 
+INFO:root:Rank 0, Epoch 31:2/3-step, 	loss:24.75, 	pred_loss:24.75, 	distance_loss:0.0, 	runing time:0.42845654487609863s, 	left_time:0.00012666563193003337h 
+INFO:root:Rank 0, Epoch 31:3/3-step, 	loss:33.25, 	pred_loss:33.25, 	distance_loss:0.0, 	runing time:0.42405056953430176s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 31: 27.083333333333332
+INFO:root:Training Epoch 32:
+INFO:root:Rank 0, Epoch 32:1/3-step, 	loss:19.25, 	pred_loss:19.25, 	distance_loss:0.0, 	runing time:0.4585425853729248s, 	left_time:0.000254745880762736h 
+INFO:root:Rank 0, Epoch 32:2/3-step, 	loss:13.125, 	pred_loss:13.125, 	distance_loss:0.0, 	runing time:0.4632294178009033s, 	left_time:0.00012802388932969835h 
+INFO:root:Rank 0, Epoch 32:3/3-step, 	loss:19.75, 	pred_loss:19.75, 	distance_loss:0.0, 	runing time:0.4265899658203125s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 32: 17.375
+INFO:root:Training Epoch 33:
+INFO:root:Rank 0, Epoch 33:1/3-step, 	loss:17.25, 	pred_loss:17.25, 	distance_loss:0.0, 	runing time:0.44803810119628906s, 	left_time:0.0002489100562201606h 
+INFO:root:Rank 0, Epoch 33:2/3-step, 	loss:23.5, 	pred_loss:23.5, 	distance_loss:0.0, 	runing time:0.4295356273651123s, 	left_time:0.00012188524007797241h 
+INFO:root:Rank 0, Epoch 33:3/3-step, 	loss:10.25, 	pred_loss:10.25, 	distance_loss:0.0, 	runing time:0.44974303245544434s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 33: 17.0
+INFO:root:Training Epoch 34:
+INFO:root:Rank 0, Epoch 34:1/3-step, 	loss:14.8125, 	pred_loss:14.8125, 	distance_loss:0.0, 	runing time:0.45253562927246094s, 	left_time:0.000251408682929145h 
+INFO:root:Rank 0, Epoch 34:2/3-step, 	loss:15.75, 	pred_loss:15.75, 	distance_loss:0.0, 	runing time:0.44028306007385254s, 	left_time:0.00012400259574254355h 
+INFO:root:Rank 0, Epoch 34:3/3-step, 	loss:12.0, 	pred_loss:12.0, 	distance_loss:0.0, 	runing time:0.4508211612701416s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 34: 14.1875
+INFO:root:Training Epoch 35:
+INFO:root:Rank 0, Epoch 35:1/3-step, 	loss:8.5625, 	pred_loss:8.5625, 	distance_loss:0.0, 	runing time:0.4588932991027832s, 	left_time:0.00025494072172376847h 
+INFO:root:Rank 0, Epoch 35:2/3-step, 	loss:19.25, 	pred_loss:19.25, 	distance_loss:0.0, 	runing time:0.4659733772277832s, 	left_time:0.000128453705045912h 
+INFO:root:Rank 0, Epoch 35:3/3-step, 	loss:20.875, 	pred_loss:20.875, 	distance_loss:0.0, 	runing time:0.41814422607421875s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 35: 16.229166666666668
+INFO:root:Training Epoch 36:
+INFO:root:Rank 0, Epoch 36:1/3-step, 	loss:9.0625, 	pred_loss:9.0625, 	distance_loss:0.0, 	runing time:0.4853842258453369s, 	left_time:0.0002696579032474094h 
+INFO:root:Rank 0, Epoch 36:2/3-step, 	loss:14.875, 	pred_loss:14.875, 	distance_loss:0.0, 	runing time:0.4423072338104248s, 	left_time:0.00012884603606330025h 
+INFO:root:Rank 0, Epoch 36:3/3-step, 	loss:21.375, 	pred_loss:21.375, 	distance_loss:0.0, 	runing time:0.4201829433441162s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 36: 15.104166666666666
+INFO:root:Training Epoch 37:
+INFO:root:Rank 0, Epoch 37:1/3-step, 	loss:8.0, 	pred_loss:8.0, 	distance_loss:0.0, 	runing time:0.48110127449035645s, 	left_time:0.0002672784858279758h 
+INFO:root:Rank 0, Epoch 37:2/3-step, 	loss:17.0, 	pred_loss:17.0, 	distance_loss:0.0, 	runing time:0.4283599853515625s, 	left_time:0.00012631406386693318h 
+INFO:root:Rank 0, Epoch 37:3/3-step, 	loss:21.125, 	pred_loss:21.125, 	distance_loss:0.0, 	runing time:0.42031359672546387s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 37: 15.375
+INFO:root:Training Epoch 38:
+INFO:root:Rank 0, Epoch 38:1/3-step, 	loss:8.25, 	pred_loss:8.25, 	distance_loss:0.0, 	runing time:0.48280906677246094s, 	left_time:0.00026822725931803385h 
+INFO:root:Rank 0, Epoch 38:2/3-step, 	loss:10.625, 	pred_loss:10.625, 	distance_loss:0.0, 	runing time:0.4255716800689697s, 	left_time:0.00012616399261686538h 
+INFO:root:Rank 0, Epoch 38:3/3-step, 	loss:14.125, 	pred_loss:14.125, 	distance_loss:0.0, 	runing time:0.41995882987976074s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 38: 11.0
+INFO:root:Training Epoch 39:
+INFO:root:Rank 0, Epoch 39:1/3-step, 	loss:16.5, 	pred_loss:16.5, 	distance_loss:0.0, 	runing time:0.45886969566345215s, 	left_time:0.00025492760870191787h 
+INFO:root:Rank 0, Epoch 39:2/3-step, 	loss:8.5, 	pred_loss:8.5, 	distance_loss:0.0, 	runing time:0.43312621116638184s, 	left_time:0.0001238883203930325h 
+INFO:root:Rank 0, Epoch 39:3/3-step, 	loss:8.75, 	pred_loss:8.75, 	distance_loss:0.0, 	runing time:0.4587218761444092s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 39: 11.25
+INFO:root:Training Epoch 40:
+INFO:root:Rank 0, Epoch 40:1/3-step, 	loss:8.1875, 	pred_loss:8.1875, 	distance_loss:0.0, 	runing time:0.4473114013671875s, 	left_time:0.00024850633409288195h 
+INFO:root:Rank 0, Epoch 40:2/3-step, 	loss:10.6875, 	pred_loss:10.6875, 	distance_loss:0.0, 	runing time:0.4663519859313965s, 	left_time:0.00012689769268035887h 
+INFO:root:Rank 0, Epoch 40:3/3-step, 	loss:13.0, 	pred_loss:13.0, 	distance_loss:0.0, 	runing time:0.42625975608825684s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 40: 10.625
+INFO:root:Training Epoch 41:
+INFO:root:Rank 0, Epoch 41:1/3-step, 	loss:3.453125, 	pred_loss:3.453125, 	distance_loss:0.0, 	runing time:0.485943078994751s, 	left_time:0.00026996837721930607h 
+INFO:root:Rank 0, Epoch 41:2/3-step, 	loss:8.1875, 	pred_loss:8.1875, 	distance_loss:0.0, 	runing time:0.44232797622680664s, 	left_time:0.00012892653544743855h 
+INFO:root:Rank 0, Epoch 41:3/3-step, 	loss:71.5, 	pred_loss:71.5, 	distance_loss:0.0, 	runing time:0.41420626640319824s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 41: 27.713541666666668
+INFO:root:Training Epoch 42:
+INFO:root:Rank 0, Epoch 42:1/3-step, 	loss:9.125, 	pred_loss:9.125, 	distance_loss:0.0, 	runing time:0.45725035667419434s, 	left_time:0.000254027975930108h 
+INFO:root:Rank 0, Epoch 42:2/3-step, 	loss:8.4375, 	pred_loss:8.4375, 	distance_loss:0.0, 	runing time:0.4659101963043213s, 	left_time:0.00012821674346923827h 
+INFO:root:Rank 0, Epoch 42:3/3-step, 	loss:10.5, 	pred_loss:10.5, 	distance_loss:0.0, 	runing time:0.41759586334228516s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 42: 9.354166666666666
+INFO:root:Training Epoch 43:
+INFO:root:Rank 0, Epoch 43:1/3-step, 	loss:6.21875, 	pred_loss:6.21875, 	distance_loss:0.0, 	runing time:0.45650744438171387s, 	left_time:0.0002536152468787299h 
+INFO:root:Rank 0, Epoch 43:2/3-step, 	loss:4.96875, 	pred_loss:4.96875, 	distance_loss:0.0, 	runing time:0.4393751621246338s, 	left_time:0.0001244281397925483h 
+INFO:root:Rank 0, Epoch 43:3/3-step, 	loss:5.71875, 	pred_loss:5.71875, 	distance_loss:0.0, 	runing time:0.4542100429534912s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 43: 5.635416666666667
+INFO:root:Training Epoch 44:
+INFO:root:Rank 0, Epoch 44:1/3-step, 	loss:4.34375, 	pred_loss:4.34375, 	distance_loss:0.0, 	runing time:0.4574928283691406s, 	left_time:0.0002541626824273003h 
+INFO:root:Rank 0, Epoch 44:2/3-step, 	loss:4.65625, 	pred_loss:4.65625, 	distance_loss:0.0, 	runing time:0.44569897651672363s, 	left_time:0.0001254433062341478h 
+INFO:root:Rank 0, Epoch 44:3/3-step, 	loss:6.6875, 	pred_loss:6.6875, 	distance_loss:0.0, 	runing time:0.4498319625854492s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 44: 5.229166666666667
+INFO:root:Training Epoch 45:
+INFO:root:Rank 0, Epoch 45:1/3-step, 	loss:4.0625, 	pred_loss:4.0625, 	distance_loss:0.0, 	runing time:0.4477965831756592s, 	left_time:0.00024877587954203286h 
+INFO:root:Rank 0, Epoch 45:2/3-step, 	loss:6.28125, 	pred_loss:6.28125, 	distance_loss:0.0, 	runing time:0.46830296516418457s, 	left_time:0.00012723604838053385h 
+INFO:root:Rank 0, Epoch 45:3/3-step, 	loss:8.125, 	pred_loss:8.125, 	distance_loss:0.0, 	runing time:0.42122554779052734s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 45: 6.15625
+INFO:root:Training Epoch 46:
+INFO:root:Rank 0, Epoch 46:1/3-step, 	loss:6.09375, 	pred_loss:6.09375, 	distance_loss:0.0, 	runing time:0.48520827293395996s, 	left_time:0.00026956015162997774h 
+INFO:root:Rank 0, Epoch 46:2/3-step, 	loss:10.625, 	pred_loss:10.625, 	distance_loss:0.0, 	runing time:0.4401988983154297s, 	left_time:0.00012852877378463745h 
+INFO:root:Rank 0, Epoch 46:3/3-step, 	loss:2.65625, 	pred_loss:2.65625, 	distance_loss:0.0, 	runing time:0.4254910945892334s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 46: 6.458333333333333
+INFO:root:Training Epoch 47:
+INFO:root:Rank 0, Epoch 47:1/3-step, 	loss:6.84375, 	pred_loss:6.84375, 	distance_loss:0.0, 	runing time:0.4478325843811035s, 	left_time:0.00024879588021172415h 
+INFO:root:Rank 0, Epoch 47:2/3-step, 	loss:3.046875, 	pred_loss:3.046875, 	distance_loss:0.0, 	runing time:0.4652698040008545s, 	left_time:0.00012681977616416082h 
+INFO:root:Rank 0, Epoch 47:3/3-step, 	loss:6.40625, 	pred_loss:6.40625, 	distance_loss:0.0, 	runing time:0.6237924098968506s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 47: 5.432291666666667
+INFO:root:Training Epoch 48:
+INFO:root:Rank 0, Epoch 48:1/3-step, 	loss:1.84375, 	pred_loss:1.84375, 	distance_loss:0.0, 	runing time:0.4456062316894531s, 	left_time:0.00024755901760525174h 
+INFO:root:Rank 0, Epoch 48:2/3-step, 	loss:5.1875, 	pred_loss:5.1875, 	distance_loss:0.0, 	runing time:0.4394683837890625s, 	left_time:0.0001229270299275716h 
+INFO:root:Rank 0, Epoch 48:3/3-step, 	loss:10.625, 	pred_loss:10.625, 	distance_loss:0.0, 	runing time:0.45110201835632324s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 48: 5.885416666666667
+INFO:root:Training Epoch 49:
+INFO:root:Rank 0, Epoch 49:1/3-step, 	loss:4.71875, 	pred_loss:4.71875, 	distance_loss:0.0, 	runing time:0.48452305793762207s, 	left_time:0.00026917947663201227h 
+INFO:root:Rank 0, Epoch 49:2/3-step, 	loss:3.453125, 	pred_loss:3.453125, 	distance_loss:0.0, 	runing time:0.44136619567871094s, 	left_time:0.00012859572966893515h 
+INFO:root:Rank 0, Epoch 49:3/3-step, 	loss:7.90625, 	pred_loss:7.90625, 	distance_loss:0.0, 	runing time:0.4150125980377197s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 49: 5.359375
+INFO:root:Training Epoch 50:
+INFO:root:Rank 0, Epoch 50:1/3-step, 	loss:15.8125, 	pred_loss:15.8125, 	distance_loss:0.0, 	runing time:0.4483683109283447s, 	left_time:0.00024909350607130263h 
+INFO:root:Rank 0, Epoch 50:2/3-step, 	loss:9.6875, 	pred_loss:9.6875, 	distance_loss:0.0, 	runing time:0.4404308795928955s, 	left_time:0.00012344433201683894h 
+INFO:root:Rank 0, Epoch 50:3/3-step, 	loss:4.875, 	pred_loss:4.875, 	distance_loss:0.0, 	runing time:0.4539794921875s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 50: 10.125
+INFO:root:Training Epoch 51:
+INFO:root:Rank 0, Epoch 51:1/3-step, 	loss:7.875, 	pred_loss:7.875, 	distance_loss:0.0, 	runing time:0.4499073028564453s, 	left_time:0.00024994850158691404h 
+INFO:root:Rank 0, Epoch 51:2/3-step, 	loss:10.375, 	pred_loss:10.375, 	distance_loss:0.0, 	runing time:0.46350765228271484s, 	left_time:0.00012686318821377224h 
+INFO:root:Rank 0, Epoch 51:3/3-step, 	loss:18.5, 	pred_loss:18.5, 	distance_loss:0.0, 	runing time:0.4161043167114258s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 51: 12.25
+INFO:root:Training Epoch 52:
+INFO:root:Rank 0, Epoch 52:1/3-step, 	loss:6.875, 	pred_loss:6.875, 	distance_loss:0.0, 	runing time:0.4856092929840088s, 	left_time:0.00026978294054667157h 
+INFO:root:Rank 0, Epoch 52:2/3-step, 	loss:26.25, 	pred_loss:26.25, 	distance_loss:0.0, 	runing time:0.43616461753845215s, 	left_time:0.00012802415423923067h 
+INFO:root:Rank 0, Epoch 52:3/3-step, 	loss:3.5625, 	pred_loss:3.5625, 	distance_loss:0.0, 	runing time:0.41825127601623535s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 52: 12.229166666666666
+INFO:root:Training Epoch 53:
+INFO:root:Rank 0, Epoch 53:1/3-step, 	loss:7.8125, 	pred_loss:7.8125, 	distance_loss:0.0, 	runing time:0.45694851875305176s, 	left_time:0.00025386028819613987h 
+INFO:root:Rank 0, Epoch 53:2/3-step, 	loss:4.1875, 	pred_loss:4.1875, 	distance_loss:0.0, 	runing time:0.44260573387145996s, 	left_time:0.00012493809064229332h 
+INFO:root:Rank 0, Epoch 53:3/3-step, 	loss:5.3125, 	pred_loss:5.3125, 	distance_loss:0.0, 	runing time:0.4502396583557129s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 53: 5.770833333333333
+INFO:root:Training Epoch 54:
+INFO:root:Rank 0, Epoch 54:1/3-step, 	loss:4.53125, 	pred_loss:4.53125, 	distance_loss:0.0, 	runing time:0.4592733383178711s, 	left_time:0.0002551518546210395h 
+INFO:root:Rank 0, Epoch 54:2/3-step, 	loss:7.8125, 	pred_loss:7.8125, 	distance_loss:0.0, 	runing time:0.43206024169921875s, 	left_time:0.00012379633055792914h 
+INFO:root:Rank 0, Epoch 54:3/3-step, 	loss:3.25, 	pred_loss:3.25, 	distance_loss:0.0, 	runing time:0.4524815082550049s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 54: 5.197916666666667
+INFO:root:Training Epoch 55:
+INFO:root:Rank 0, Epoch 55:1/3-step, 	loss:3.703125, 	pred_loss:3.703125, 	distance_loss:0.0, 	runing time:0.4826667308807373s, 	left_time:0.0002681481838226318h 
+INFO:root:Rank 0, Epoch 55:2/3-step, 	loss:4.40625, 	pred_loss:4.40625, 	distance_loss:0.0, 	runing time:0.4400937557220459s, 	left_time:0.000128161178694831h 
+INFO:root:Rank 0, Epoch 55:3/3-step, 	loss:2.625, 	pred_loss:2.625, 	distance_loss:0.0, 	runing time:0.4193904399871826s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 55: 3.578125
+INFO:root:Training Epoch 56:
+INFO:root:Rank 0, Epoch 56:1/3-step, 	loss:1.84375, 	pred_loss:1.84375, 	distance_loss:0.0, 	runing time:0.4618661403656006s, 	left_time:0.00025659230020311143h 
+INFO:root:Rank 0, Epoch 56:2/3-step, 	loss:10.0625, 	pred_loss:10.0625, 	distance_loss:0.0, 	runing time:0.4313983917236328s, 	left_time:0.00012406451834572687h 
+INFO:root:Rank 0, Epoch 56:3/3-step, 	loss:2.5, 	pred_loss:2.5, 	distance_loss:0.0, 	runing time:0.45012354850769043s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 56: 4.802083333333333
+INFO:root:Training Epoch 57:
+INFO:root:Rank 0, Epoch 57:1/3-step, 	loss:0.83203125, 	pred_loss:0.83203125, 	distance_loss:0.0, 	runing time:0.48273158073425293s, 	left_time:0.00026818421151902943h 
+INFO:root:Rank 0, Epoch 57:2/3-step, 	loss:27.875, 	pred_loss:27.875, 	distance_loss:0.0, 	runing time:0.42639875411987305s, 	left_time:0.00012626810206307307h 
+INFO:root:Rank 0, Epoch 57:3/3-step, 	loss:5.09375, 	pred_loss:5.09375, 	distance_loss:0.0, 	runing time:0.41973066329956055s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 57: 11.266927083333334
+INFO:root:Training Epoch 58:
+INFO:root:Rank 0, Epoch 58:1/3-step, 	loss:2.515625, 	pred_loss:2.515625, 	distance_loss:0.0, 	runing time:0.4856603145599365s, 	left_time:0.00026981128586663143h 
+INFO:root:Rank 0, Epoch 58:2/3-step, 	loss:3.59375, 	pred_loss:3.59375, 	distance_loss:0.0, 	runing time:0.4452695846557617s, 	left_time:0.00012929581933551363h 
+INFO:root:Rank 0, Epoch 58:3/3-step, 	loss:4.9375, 	pred_loss:4.9375, 	distance_loss:0.0, 	runing time:0.42130613327026367s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 58: 3.6822916666666665
+INFO:root:Training Epoch 59:
+INFO:root:Rank 0, Epoch 59:1/3-step, 	loss:4.03125, 	pred_loss:4.03125, 	distance_loss:0.0, 	runing time:0.45278072357177734s, 	left_time:0.0002515448464287652h 
+INFO:root:Rank 0, Epoch 59:2/3-step, 	loss:2.640625, 	pred_loss:2.640625, 	distance_loss:0.0, 	runing time:0.428600549697876s, 	left_time:0.0001224140657318963h 
+INFO:root:Rank 0, Epoch 59:3/3-step, 	loss:6.15625, 	pred_loss:6.15625, 	distance_loss:0.0, 	runing time:0.45413780212402344s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 59: 4.276041666666667
+INFO:root:Training Epoch 60:
+INFO:root:Rank 0, Epoch 60:1/3-step, 	loss:2.796875, 	pred_loss:2.796875, 	distance_loss:0.0, 	runing time:0.46195006370544434s, 	left_time:0.0002566389242808024h 
+INFO:root:Rank 0, Epoch 60:2/3-step, 	loss:7.53125, 	pred_loss:7.53125, 	distance_loss:0.0, 	runing time:0.46588587760925293s, 	left_time:0.00012886610296037462h 
+INFO:root:Rank 0, Epoch 60:3/3-step, 	loss:13.0, 	pred_loss:13.0, 	distance_loss:0.0, 	runing time:0.4149057865142822s, 	left_time:0.0h 
+INFO:root:Evaluation ...
+INFO:root:Training Epoch 61:
+INFO:root:Rank 0, Epoch 61:1/3-step, 	loss:6.3125, 	pred_loss:6.3125, 	distance_loss:0.0, 	runing time:0.4598400592803955s, 	left_time:0.00025546669960021975h 
+INFO:root:Rank 0, Epoch 61:2/3-step, 	loss:2.84375, 	pred_loss:2.84375, 	distance_loss:0.0, 	runing time:0.44022059440612793s, 	left_time:0.00012500842412312827h 
+INFO:root:Rank 0, Epoch 61:3/3-step, 	loss:5.6875, 	pred_loss:5.6875, 	distance_loss:0.0, 	runing time:0.4487607479095459s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 61: 4.947916666666667
+INFO:root:Training Epoch 62:
+INFO:root:Rank 0, Epoch 62:1/3-step, 	loss:5.59375, 	pred_loss:5.59375, 	distance_loss:0.0, 	runing time:0.48337721824645996s, 	left_time:0.0002685428990258111h 
+INFO:root:Rank 0, Epoch 62:2/3-step, 	loss:3.171875, 	pred_loss:3.171875, 	distance_loss:0.0, 	runing time:0.44431185722351074s, 	left_time:0.00012884570492638483h 
+INFO:root:Rank 0, Epoch 62:3/3-step, 	loss:4.5, 	pred_loss:4.5, 	distance_loss:0.0, 	runing time:0.42640161514282227s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 62: 4.421875
+INFO:root:Training Epoch 63:
+INFO:root:Rank 0, Epoch 63:1/3-step, 	loss:5.5625, 	pred_loss:5.5625, 	distance_loss:0.0, 	runing time:0.4521634578704834s, 	left_time:0.00025120192103915743h 
+INFO:root:Rank 0, Epoch 63:2/3-step, 	loss:1.8984375, 	pred_loss:1.8984375, 	distance_loss:0.0, 	runing time:0.4423997402191162s, 	left_time:0.00012424488862355552h 
+INFO:root:Rank 0, Epoch 63:3/3-step, 	loss:5.65625, 	pred_loss:5.65625, 	distance_loss:0.0, 	runing time:0.44843196868896484s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 63: 4.372395833333333
+INFO:root:Training Epoch 64:
+INFO:root:Rank 0, Epoch 64:1/3-step, 	loss:3.546875, 	pred_loss:3.546875, 	distance_loss:0.0, 	runing time:0.44870972633361816s, 	left_time:0.0002492831812964545h 
+INFO:root:Rank 0, Epoch 64:2/3-step, 	loss:3.109375, 	pred_loss:3.109375, 	distance_loss:0.0, 	runing time:0.4649233818054199s, 	left_time:0.00012689348724153306h 
+INFO:root:Rank 0, Epoch 64:3/3-step, 	loss:4.8125, 	pred_loss:4.8125, 	distance_loss:0.0, 	runing time:0.4230306148529053s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 64: 3.8229166666666665
+INFO:root:Training Epoch 65:
+INFO:root:Rank 0, Epoch 65:1/3-step, 	loss:2.59375, 	pred_loss:2.59375, 	distance_loss:0.0, 	runing time:0.484175443649292s, 	left_time:0.00026898635758294h 
+INFO:root:Rank 0, Epoch 65:2/3-step, 	loss:3.46875, 	pred_loss:3.46875, 	distance_loss:0.0, 	runing time:0.42855119705200195s, 	left_time:0.00012676758898629082h 
+INFO:root:Rank 0, Epoch 65:3/3-step, 	loss:25.375, 	pred_loss:25.375, 	distance_loss:0.0, 	runing time:0.410991907119751s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 65: 10.479166666666666
+INFO:root:Training Epoch 66:
+INFO:root:Rank 0, Epoch 66:1/3-step, 	loss:2.234375, 	pred_loss:2.234375, 	distance_loss:0.0, 	runing time:0.4611949920654297s, 	left_time:0.00025621944003634983h 
+INFO:root:Rank 0, Epoch 66:2/3-step, 	loss:4.25, 	pred_loss:4.25, 	distance_loss:0.0, 	runing time:0.4677860736846924s, 	left_time:0.0001290251480208503h 
+INFO:root:Rank 0, Epoch 66:3/3-step, 	loss:18.125, 	pred_loss:18.125, 	distance_loss:0.0, 	runing time:0.4196462631225586s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 66: 8.203125
+INFO:root:Training Epoch 67:
+INFO:root:Rank 0, Epoch 67:1/3-step, 	loss:2.640625, 	pred_loss:2.640625, 	distance_loss:0.0, 	runing time:0.4862971305847168s, 	left_time:0.00027016507254706487h 
+INFO:root:Rank 0, Epoch 67:2/3-step, 	loss:1.53125, 	pred_loss:1.53125, 	distance_loss:0.0, 	runing time:0.4426124095916748s, 	left_time:0.00012901521391338772h 
+INFO:root:Rank 0, Epoch 67:3/3-step, 	loss:12.875, 	pred_loss:12.875, 	distance_loss:0.0, 	runing time:0.4133870601654053s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 67: 5.682291666666667
+INFO:root:Training Epoch 68:
+INFO:root:Rank 0, Epoch 68:1/3-step, 	loss:14.5625, 	pred_loss:14.5625, 	distance_loss:0.0, 	runing time:0.4536430835723877s, 	left_time:0.0002520239353179932h 
+INFO:root:Rank 0, Epoch 68:2/3-step, 	loss:3.09375, 	pred_loss:3.09375, 	distance_loss:0.0, 	runing time:0.44277191162109375s, 	left_time:0.0001245020826657613h 
+INFO:root:Rank 0, Epoch 68:3/3-step, 	loss:2.90625, 	pred_loss:2.90625, 	distance_loss:0.0, 	runing time:0.45142126083374023s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 68: 6.854166666666667
+INFO:root:Training Epoch 69:
+INFO:root:Rank 0, Epoch 69:1/3-step, 	loss:3.171875, 	pred_loss:3.171875, 	distance_loss:0.0, 	runing time:0.44736266136169434s, 	left_time:0.000248534811867608h 
+INFO:root:Rank 0, Epoch 69:2/3-step, 	loss:2.671875, 	pred_loss:2.671875, 	distance_loss:0.0, 	runing time:0.44171595573425293s, 	left_time:0.000123483141263326h 
+INFO:root:Rank 0, Epoch 69:3/3-step, 	loss:2.0, 	pred_loss:2.0, 	distance_loss:0.0, 	runing time:0.4533228874206543s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 69: 2.6145833333333335
+INFO:root:Training Epoch 70:
+INFO:root:Rank 0, Epoch 70:1/3-step, 	loss:2.484375, 	pred_loss:2.484375, 	distance_loss:0.0, 	runing time:0.45749568939208984s, 	left_time:0.0002541642718844944h 
+INFO:root:Rank 0, Epoch 70:2/3-step, 	loss:4.09375, 	pred_loss:4.09375, 	distance_loss:0.0, 	runing time:0.46720027923583984s, 	left_time:0.00012842999564276802h 
+INFO:root:Rank 0, Epoch 70:3/3-step, 	loss:2.484375, 	pred_loss:2.484375, 	distance_loss:0.0, 	runing time:0.4274585247039795s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 70: 3.0208333333333335
+INFO:root:Training Epoch 71:
+INFO:root:Rank 0, Epoch 71:1/3-step, 	loss:1.703125, 	pred_loss:1.703125, 	distance_loss:0.0, 	runing time:0.6257739067077637s, 	left_time:0.00034765217039320204h 
+INFO:root:Rank 0, Epoch 71:2/3-step, 	loss:1.265625, 	pred_loss:1.265625, 	distance_loss:0.0, 	runing time:0.44022178649902344s, 	left_time:0.00014805495738983153h 
+INFO:root:Rank 0, Epoch 71:3/3-step, 	loss:2.1875, 	pred_loss:2.1875, 	distance_loss:0.0, 	runing time:0.4494502544403076s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 71: 1.71875
+INFO:root:Training Epoch 72:
+INFO:root:Rank 0, Epoch 72:1/3-step, 	loss:2.359375, 	pred_loss:2.359375, 	distance_loss:0.0, 	runing time:0.46031880378723145s, 	left_time:0.0002557326687706841h 
+INFO:root:Rank 0, Epoch 72:2/3-step, 	loss:5.34375, 	pred_loss:5.34375, 	distance_loss:0.0, 	runing time:0.4333643913269043s, 	left_time:0.0001241226659880744h 
+INFO:root:Rank 0, Epoch 72:3/3-step, 	loss:1.796875, 	pred_loss:1.796875, 	distance_loss:0.0, 	runing time:0.4489610195159912s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 72: 3.1666666666666665
+INFO:root:Training Epoch 73:
+INFO:root:Rank 0, Epoch 73:1/3-step, 	loss:0.796875, 	pred_loss:0.796875, 	distance_loss:0.0, 	runing time:0.48636651039123535s, 	left_time:0.0002702036168840196h 
+INFO:root:Rank 0, Epoch 73:2/3-step, 	loss:3.109375, 	pred_loss:3.109375, 	distance_loss:0.0, 	runing time:0.43232202529907227s, 	left_time:0.00012759562995698717h 
+INFO:root:Rank 0, Epoch 73:3/3-step, 	loss:3.015625, 	pred_loss:3.015625, 	distance_loss:0.0, 	runing time:0.4199495315551758s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 73: 2.3072916666666665
+INFO:root:Training Epoch 74:
+INFO:root:Rank 0, Epoch 74:1/3-step, 	loss:1.28125, 	pred_loss:1.28125, 	distance_loss:0.0, 	runing time:0.4862830638885498s, 	left_time:0.000270157257715861h 
+INFO:root:Rank 0, Epoch 74:2/3-step, 	loss:1.640625, 	pred_loss:1.640625, 	distance_loss:0.0, 	runing time:0.4321439266204834s, 	left_time:0.00012755930423736573h 
+INFO:root:Rank 0, Epoch 74:3/3-step, 	loss:2.84375, 	pred_loss:2.84375, 	distance_loss:0.0, 	runing time:0.4246056079864502s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 74: 1.921875
+INFO:root:Training Epoch 75:
+INFO:root:Rank 0, Epoch 75:1/3-step, 	loss:0.80078125, 	pred_loss:0.80078125, 	distance_loss:0.0, 	runing time:0.46230268478393555s, 	left_time:0.0002568348248799642h 
+INFO:root:Rank 0, Epoch 75:2/3-step, 	loss:1.6171875, 	pred_loss:1.6171875, 	distance_loss:0.0, 	runing time:0.4650604724884033s, 	left_time:0.00012880043851004705h 
+INFO:root:Rank 0, Epoch 75:3/3-step, 	loss:1.359375, 	pred_loss:1.359375, 	distance_loss:0.0, 	runing time:0.4301760196685791s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 75: 1.2591145833333333
+INFO:root:Training Epoch 76:
+INFO:root:Rank 0, Epoch 76:1/3-step, 	loss:1.5, 	pred_loss:1.5, 	distance_loss:0.0, 	runing time:0.4566948413848877s, 	left_time:0.0002537193563249376h 
+INFO:root:Rank 0, Epoch 76:2/3-step, 	loss:27.875, 	pred_loss:27.875, 	distance_loss:0.0, 	runing time:0.42377400398254395s, 	left_time:0.0001222873396343655h 
+INFO:root:Rank 0, Epoch 76:3/3-step, 	loss:1.125, 	pred_loss:1.125, 	distance_loss:0.0, 	runing time:0.45509982109069824s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 76: 10.166666666666666
+INFO:root:Training Epoch 77:
+INFO:root:Rank 0, Epoch 77:1/3-step, 	loss:1.875, 	pred_loss:1.875, 	distance_loss:0.0, 	runing time:0.46552371978759766s, 	left_time:0.00025862428877088757h 
+INFO:root:Rank 0, Epoch 77:2/3-step, 	loss:1.8515625, 	pred_loss:1.8515625, 	distance_loss:0.0, 	runing time:0.4718329906463623s, 	left_time:0.00013018843200471666h 
+INFO:root:Rank 0, Epoch 77:3/3-step, 	loss:1.578125, 	pred_loss:1.578125, 	distance_loss:0.0, 	runing time:0.43088269233703613s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 77: 1.7682291666666667
+INFO:root:Training Epoch 78:
+INFO:root:Rank 0, Epoch 78:1/3-step, 	loss:2.609375, 	pred_loss:2.609375, 	distance_loss:0.0, 	runing time:0.4602091312408447s, 	left_time:0.00025567173957824707h 
+INFO:root:Rank 0, Epoch 78:2/3-step, 	loss:1.7890625, 	pred_loss:1.7890625, 	distance_loss:0.0, 	runing time:0.4323692321777344s, 	left_time:0.00012396921714146933h 
+INFO:root:Rank 0, Epoch 78:3/3-step, 	loss:1.0078125, 	pred_loss:1.0078125, 	distance_loss:0.0, 	runing time:0.4548649787902832s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 78: 1.8020833333333333
+INFO:root:Training Epoch 79:
+INFO:root:Rank 0, Epoch 79:1/3-step, 	loss:1.8125, 	pred_loss:1.8125, 	distance_loss:0.0, 	runing time:0.45331478118896484s, 	left_time:0.00025184154510498046h 
+INFO:root:Rank 0, Epoch 79:2/3-step, 	loss:2.34375, 	pred_loss:2.34375, 	distance_loss:0.0, 	runing time:0.4440014362335205s, 	left_time:0.00012462725241978964h 
+INFO:root:Rank 0, Epoch 79:3/3-step, 	loss:2.1875, 	pred_loss:2.1875, 	distance_loss:0.0, 	runing time:0.45389556884765625s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 79: 2.1145833333333335
+INFO:root:Training Epoch 80:
+INFO:root:Rank 0, Epoch 80:1/3-step, 	loss:18.0, 	pred_loss:18.0, 	distance_loss:0.0, 	runing time:0.4552125930786133s, 	left_time:0.00025289588504367403h 
+INFO:root:Rank 0, Epoch 80:2/3-step, 	loss:2.5, 	pred_loss:2.5, 	distance_loss:0.0, 	runing time:0.443988561630249s, 	left_time:0.00012488904926511975h 
+INFO:root:Rank 0, Epoch 80:3/3-step, 	loss:2.484375, 	pred_loss:2.484375, 	distance_loss:0.0, 	runing time:0.4539978504180908s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 80: 7.661458333333333
+INFO:root:Training Epoch 81:
+INFO:root:Rank 0, Epoch 81:1/3-step, 	loss:1.5546875, 	pred_loss:1.5546875, 	distance_loss:0.0, 	runing time:0.4876236915588379s, 	left_time:0.00027090205086602103h 
+INFO:root:Rank 0, Epoch 81:2/3-step, 	loss:2.265625, 	pred_loss:2.265625, 	distance_loss:0.0, 	runing time:0.44011354446411133s, 	left_time:0.00012885239389207628h 
+INFO:root:Rank 0, Epoch 81:3/3-step, 	loss:2.984375, 	pred_loss:2.984375, 	distance_loss:0.0, 	runing time:0.4178013801574707s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 81: 2.2682291666666665
+INFO:root:Training Epoch 82:
+INFO:root:Rank 0, Epoch 82:1/3-step, 	loss:2.125, 	pred_loss:2.125, 	distance_loss:0.0, 	runing time:0.485107421875s, 	left_time:0.0002695041232638889h 
+INFO:root:Rank 0, Epoch 82:2/3-step, 	loss:2.359375, 	pred_loss:2.359375, 	distance_loss:0.0, 	runing time:0.4348759651184082s, 	left_time:0.00012777547041575114h 
+INFO:root:Rank 0, Epoch 82:3/3-step, 	loss:2.328125, 	pred_loss:2.328125, 	distance_loss:0.0, 	runing time:0.4331657886505127s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 82: 2.2708333333333335
+INFO:root:Training Epoch 83:
+INFO:root:Rank 0, Epoch 83:1/3-step, 	loss:1.453125, 	pred_loss:1.453125, 	distance_loss:0.0, 	runing time:0.4887247085571289s, 	left_time:0.00027151372697618273h 
+INFO:root:Rank 0, Epoch 83:2/3-step, 	loss:35.75, 	pred_loss:35.75, 	distance_loss:0.0, 	runing time:0.4252283573150635s, 	left_time:0.00012693792581558227h 
+INFO:root:Rank 0, Epoch 83:3/3-step, 	loss:1.5703125, 	pred_loss:1.5703125, 	distance_loss:0.0, 	runing time:0.42934322357177734s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 83: 12.924479166666666
+INFO:root:Training Epoch 84:
+INFO:root:Rank 0, Epoch 84:1/3-step, 	loss:1.0703125, 	pred_loss:1.0703125, 	distance_loss:0.0, 	runing time:0.4855020046234131s, 	left_time:0.0002697233359018962h 
+INFO:root:Rank 0, Epoch 84:2/3-step, 	loss:2.046875, 	pred_loss:2.046875, 	distance_loss:0.0, 	runing time:0.44638562202453613s, 	left_time:0.00012942883703443738h 
+INFO:root:Rank 0, Epoch 84:3/3-step, 	loss:3.859375, 	pred_loss:3.859375, 	distance_loss:0.0, 	runing time:0.41724252700805664s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 84: 2.3255208333333335
+INFO:root:Training Epoch 85:
+INFO:root:Rank 0, Epoch 85:1/3-step, 	loss:3.71875, 	pred_loss:3.71875, 	distance_loss:0.0, 	runing time:0.44761133193969727s, 	left_time:0.0002486729621887207h 
+INFO:root:Rank 0, Epoch 85:2/3-step, 	loss:2.96875, 	pred_loss:2.96875, 	distance_loss:0.0, 	runing time:0.4358069896697998s, 	left_time:0.00012269698911243014h 
+INFO:root:Rank 0, Epoch 85:3/3-step, 	loss:1.1953125, 	pred_loss:1.1953125, 	distance_loss:0.0, 	runing time:0.4533727169036865s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 85: 2.6276041666666665
+INFO:root:Training Epoch 86:
+INFO:root:Rank 0, Epoch 86:1/3-step, 	loss:2.28125, 	pred_loss:2.28125, 	distance_loss:0.0, 	runing time:0.45965576171875s, 	left_time:0.00025536431206597224h 
+INFO:root:Rank 0, Epoch 86:2/3-step, 	loss:1.484375, 	pred_loss:1.484375, 	distance_loss:0.0, 	runing time:0.4448826313018799s, 	left_time:0.00012563033236397638h 
+INFO:root:Rank 0, Epoch 86:3/3-step, 	loss:2.265625, 	pred_loss:2.265625, 	distance_loss:0.0, 	runing time:0.4530916213989258s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 86: 2.0104166666666665
+INFO:root:Training Epoch 87:
+INFO:root:Rank 0, Epoch 87:1/3-step, 	loss:1.3203125, 	pred_loss:1.3203125, 	distance_loss:0.0, 	runing time:0.48369264602661133s, 	left_time:0.00026871813668145076h 
+INFO:root:Rank 0, Epoch 87:2/3-step, 	loss:1.15625, 	pred_loss:1.15625, 	distance_loss:0.0, 	runing time:0.4410521984100342s, 	left_time:0.0001284367839495341h 
+INFO:root:Rank 0, Epoch 87:3/3-step, 	loss:1.015625, 	pred_loss:1.015625, 	distance_loss:0.0, 	runing time:0.422863245010376s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 87: 1.1640625
+INFO:root:Training Epoch 88:
+INFO:root:Rank 0, Epoch 88:1/3-step, 	loss:1.7890625, 	pred_loss:1.7890625, 	distance_loss:0.0, 	runing time:0.484386682510376s, 	left_time:0.00026910371250576443h 
+INFO:root:Rank 0, Epoch 88:2/3-step, 	loss:1.84375, 	pred_loss:1.84375, 	distance_loss:0.0, 	runing time:0.44078660011291504s, 	left_time:0.00012849628925323486h 
+INFO:root:Rank 0, Epoch 88:3/3-step, 	loss:2.25, 	pred_loss:2.25, 	distance_loss:0.0, 	runing time:0.42159056663513184s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 88: 1.9609375
+INFO:root:Training Epoch 89:
+INFO:root:Rank 0, Epoch 89:1/3-step, 	loss:1.828125, 	pred_loss:1.828125, 	distance_loss:0.0, 	runing time:0.48586535453796387s, 	left_time:0.0002699251969655355h 
+INFO:root:Rank 0, Epoch 89:2/3-step, 	loss:1.2890625, 	pred_loss:1.2890625, 	distance_loss:0.0, 	runing time:0.443774938583374s, 	left_time:0.00012911670737796358h 
+INFO:root:Rank 0, Epoch 89:3/3-step, 	loss:1.828125, 	pred_loss:1.828125, 	distance_loss:0.0, 	runing time:0.42673182487487793s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 89: 1.6484375
+INFO:root:Training Epoch 90:
+INFO:root:Rank 0, Epoch 90:1/3-step, 	loss:1.59375, 	pred_loss:1.59375, 	distance_loss:0.0, 	runing time:0.4594535827636719s, 	left_time:0.00025525199042426215h 
+INFO:root:Rank 0, Epoch 90:2/3-step, 	loss:1.25, 	pred_loss:1.25, 	distance_loss:0.0, 	runing time:0.44414305686950684s, 	left_time:0.00012549953328238591h 
+INFO:root:Rank 0, Epoch 90:3/3-step, 	loss:1.3203125, 	pred_loss:1.3203125, 	distance_loss:0.0, 	runing time:0.4497804641723633s, 	left_time:0.0h 
+INFO:root:Evaluation ...
+INFO:root:Training Epoch 91:
+INFO:root:Rank 0, Epoch 91:1/3-step, 	loss:2.296875, 	pred_loss:2.296875, 	distance_loss:0.0, 	runing time:0.4576754570007324s, 	left_time:0.0002542641427781847h 
+INFO:root:Rank 0, Epoch 91:2/3-step, 	loss:2.0, 	pred_loss:2.0, 	distance_loss:0.0, 	runing time:0.4652132987976074s, 	left_time:0.00012817899386088053h 
+INFO:root:Rank 0, Epoch 91:3/3-step, 	loss:1.2734375, 	pred_loss:1.2734375, 	distance_loss:0.0, 	runing time:0.4190654754638672s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 91: 1.8567708333333333
+INFO:root:Training Epoch 92:
+INFO:root:Rank 0, Epoch 92:1/3-step, 	loss:2.03125, 	pred_loss:2.03125, 	distance_loss:0.0, 	runing time:0.45154643058776855s, 	left_time:0.00025085912810431587h 
+INFO:root:Rank 0, Epoch 92:2/3-step, 	loss:1.2109375, 	pred_loss:1.2109375, 	distance_loss:0.0, 	runing time:0.46574950218200684s, 	left_time:0.00012740221288469103h 
+INFO:root:Rank 0, Epoch 92:3/3-step, 	loss:2.859375, 	pred_loss:2.859375, 	distance_loss:0.0, 	runing time:0.41275954246520996s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 92: 2.0338541666666665
+INFO:root:Training Epoch 93:
+INFO:root:Rank 0, Epoch 93:1/3-step, 	loss:0.9765625, 	pred_loss:0.9765625, 	distance_loss:0.0, 	runing time:0.48401641845703125s, 	left_time:0.00026889801025390623h 
+INFO:root:Rank 0, Epoch 93:2/3-step, 	loss:2.15625, 	pred_loss:2.15625, 	distance_loss:0.0, 	runing time:0.42865991592407227s, 	left_time:0.0001267606019973755h 
+INFO:root:Rank 0, Epoch 93:3/3-step, 	loss:8.25, 	pred_loss:8.25, 	distance_loss:0.0, 	runing time:0.4188804626464844s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 93: 3.7942708333333335
+INFO:root:Training Epoch 94:
+INFO:root:Rank 0, Epoch 94:1/3-step, 	loss:2.109375, 	pred_loss:2.109375, 	distance_loss:0.0, 	runing time:0.4522056579589844s, 	left_time:0.0002512253655327691h 
+INFO:root:Rank 0, Epoch 94:2/3-step, 	loss:1.6015625, 	pred_loss:1.6015625, 	distance_loss:0.0, 	runing time:0.46517515182495117s, 	left_time:0.00012741400135887992h 
+INFO:root:Rank 0, Epoch 94:3/3-step, 	loss:1.640625, 	pred_loss:1.640625, 	distance_loss:0.0, 	runing time:0.4183962345123291s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 94: 1.7838541666666667
+INFO:root:Training Epoch 95:
+INFO:root:Rank 0, Epoch 95:1/3-step, 	loss:1.1484375, 	pred_loss:1.1484375, 	distance_loss:0.0, 	runing time:0.636136531829834s, 	left_time:0.0003534091843499078h 
+INFO:root:Rank 0, Epoch 95:2/3-step, 	loss:1.9140625, 	pred_loss:1.9140625, 	distance_loss:0.0, 	runing time:0.44286394119262695s, 	left_time:0.00014986117680867512h 
+INFO:root:Rank 0, Epoch 95:3/3-step, 	loss:1.9609375, 	pred_loss:1.9609375, 	distance_loss:0.0, 	runing time:0.45168113708496094s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 95: 1.6744791666666667
+INFO:root:Training Epoch 96:
+INFO:root:Rank 0, Epoch 96:1/3-step, 	loss:1.4375, 	pred_loss:1.4375, 	distance_loss:0.0, 	runing time:0.48283982276916504s, 	left_time:0.00026824434598286947h 
+INFO:root:Rank 0, Epoch 96:2/3-step, 	loss:1.796875, 	pred_loss:1.796875, 	distance_loss:0.0, 	runing time:0.43219780921936035s, 	left_time:0.0001270885599984063h 
+INFO:root:Rank 0, Epoch 96:3/3-step, 	loss:1.0234375, 	pred_loss:1.0234375, 	distance_loss:0.0, 	runing time:0.4160346984863281s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 96: 1.4192708333333333
+INFO:root:Training Epoch 97:
+INFO:root:Rank 0, Epoch 97:1/3-step, 	loss:0.953125, 	pred_loss:0.953125, 	distance_loss:0.0, 	runing time:0.45917654037475586s, 	left_time:0.00025509807798597547h 
+INFO:root:Rank 0, Epoch 97:2/3-step, 	loss:1.6875, 	pred_loss:1.6875, 	distance_loss:0.0, 	runing time:0.42590785026550293s, 	left_time:0.00012292838758892484h 
+INFO:root:Rank 0, Epoch 97:3/3-step, 	loss:1.2578125, 	pred_loss:1.2578125, 	distance_loss:0.0, 	runing time:0.45092058181762695s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 97: 1.2994791666666667
+INFO:root:Training Epoch 98:
+INFO:root:Rank 0, Epoch 98:1/3-step, 	loss:1.28125, 	pred_loss:1.28125, 	distance_loss:0.0, 	runing time:0.48541784286499023s, 	left_time:0.00026967657936943903h 
+INFO:root:Rank 0, Epoch 98:2/3-step, 	loss:1.8046875, 	pred_loss:1.8046875, 	distance_loss:0.0, 	runing time:0.4282956123352051s, 	left_time:0.00012690464655558268h 
+INFO:root:Rank 0, Epoch 98:3/3-step, 	loss:1.9453125, 	pred_loss:1.9453125, 	distance_loss:0.0, 	runing time:0.42294836044311523s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 98: 1.6770833333333333
+INFO:root:Training Epoch 99:
+INFO:root:Rank 0, Epoch 99:1/3-step, 	loss:1.515625, 	pred_loss:1.515625, 	distance_loss:0.0, 	runing time:0.45706796646118164s, 	left_time:0.0002539266480339898h 
+INFO:root:Rank 0, Epoch 99:2/3-step, 	loss:1.2890625, 	pred_loss:1.2890625, 	distance_loss:0.0, 	runing time:0.46655893325805664s, 	left_time:0.00012828151384989422h 
+INFO:root:Rank 0, Epoch 99:3/3-step, 	loss:2.3125, 	pred_loss:2.3125, 	distance_loss:0.0, 	runing time:0.41884326934814453s, 	left_time:0.0h 
+INFO:root:Avg Loss on Epoch 99: 1.7057291666666667
+INFO:root:Training Epoch 100:
+INFO:root:Rank 0, Epoch 100:1/3-step, 	loss:1.71875, 	pred_loss:1.71875, 	distance_loss:0.0, 	runing time:0.48628759384155273s, 	left_time:0.0002701597743564182h 
+INFO:root:Rank 0, Epoch 100:2/3-step, 	loss:0.87109375, 	pred_loss:0.87109375, 	distance_loss:0.0, 	runing time:0.4384644031524658s, 	left_time:0.00012843777736028036h 
+INFO:root:Rank 0, Epoch 100:3/3-step, 	loss:1.9375, 	pred_loss:1.9375, 	distance_loss:0.0, 	runing time:0.4187130928039551s, 	left_time:0.0h 
+INFO:root:Evaluation ...

@@ -1,0 +1,33 @@
+﻿Catalyst,Catalyst_SMILES,Aux_catalyst,Aux_catalyst_SMILES,Solvent,Solvent_SMILES,Acid,Acid_SMILES,Additive
+[diphenyl-[(2S)-pyrrolidin-2-yl]methoxy]-trimethylsilane  ,C[Si](C)(C)OC(c1ccccc1)(c1ccccc1)[C@@H]1CCCN1,nothing,nothing,PhMe,Cc1ccccc1,nothing,nothing,nothing
+[dinaphthalen-2-yl-[(2S)-pyrrolidin-2-yl]methoxy]-trimethylsilane,C[Si](C)(C)OC(c1ccc2ccccc2c1)(c1ccc2ccccc2c1)[C@@H]1CCCN1,"(1S,2S)-1-N,2-N-dimethylcyclohexane-1,2-diamine",CN[C@H]1CCCC[C@@H]1NC,PhCl,Clc1ccccc1,acetic acid,CC(=O)O,3A MS
+[diphenyl-[(2R)-pyrrolidin-2-yl]methoxy]-trimethylsilane,C[Si](C)(C)OC(c1ccccc1)(c1ccccc1)[C@H]1CCCN1,"[bis[3,5-bis(trifluoromethyl)phenyl]-[(2S)-pyrrolidin-2-yl]methoxy]-trimethylsilane",C[Si](C)(C)OC(c1cc(C(F)(F)F)cc(C(F)(F)F)c1)(c1cc(C(F)(F)F)cc(C(F)(F)F)c1)[C@@H]1CCCN1,PhCF3,FC(F)(F)c1ccccc1,2-chloroacetic acid,O=C(O)CCl,4A MS
+[dinaphthalen-2-yl-[(2R)-pyrrolidin-2-yl]methoxy]-trimethylsilane,C[Si](C)(C)OC(c1ccc2ccccc2c1)(c1ccc2ccccc2c1)[C@H]1CCCN1,"(2S,6S)-2,6-ditert-butyl-2,3,5,6-tetrahydro-1H-imidazo[1,2-a]imidazole",CC([C@H](N1)CN2C1=N[C@@H](C(C)(C)C)C2)(C)C,Mesitylene,Cc1cc(C)cc(C)c1,benzoic acid,O=C(O)c1ccccc1,5A MS
+,,"1-[(1R,2R)-2-(13-azapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaen-13-yl)cyclohexyl]-3-[3,5-bis(trifluoromethyl)phenyl]urea",O=C(Nc1cc(C(F)(F)F)cc(C(F)(F)F)c1)N[C@@H]1CCCC[C@H]1N1Cc2ccc3ccccc3c2-c2c(ccc3ccccc23)C1,DME,COCCOC,formic acid,O=CO,Ac2O
+,,"1-[3,5-bis(trifluoromethyl)phenyl]-3-[(S)-[(2S,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methyl]thiourea",C=C[C@H]1C[N@]2CC[C@H]1C[C@H]2[C@@H](NC(=S)Nc1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1ccnc2ccc(OC)cc12,"1,4-Dioxane",C1COCCO1,4-methylbenzenesulfonic acid,Cc1ccc(S(=O)(=O)O)cc1,DMAP
+,,"1-[3,5-bis(trifluoromethyl)phenyl]-3-[(1S,2S)-2-(dimethylamino)cyclohexyl]thiourea",CN(C)[C@H]1CCCC[C@@H]1NC(=S)Nc1cc(C(F)(F)F)cc(C(F)(F)F)c1,MTBE,COC(C)(C)C,"2,2,2-trifluoroacetic acid",O=C(O)C(F)(F)F,
+,,"1-[(1R,2R)-2-(dimethylamino)-1,2-diphenylethyl]-3-[(1S)-1-naphthalen-1-ylethyl]thiourea",C[C@H](NC(=S)N[C@H](c1ccccc1)[C@@H](c1ccccc1)N(C)C)c1cccc2ccccc12,Me-THF,CC1CCCO1,hydrochloric acid,Cl,
+,,"1-[3,5-bis(trifluoromethyl)phenyl]-3-[1-[2-[[3,5-bis(trifluoromethyl)phenyl]carbamothioylamino]naphthalen-1-yl]naphthalen-2-yl]thiourea",FC(F)(F)c1cc(NC(=S)Nc2ccc3ccccc3c2-c2c(NC(=S)Nc3cc(C(F)(F)F)cc(C(F)(F)F)c3)ccc3ccccc23)cc(C(F)(F)F)c1,THF,C1CCOC1,sulfuric acid,O=S(=O)(O)O,
+,,"1-[3,5-bis(trifluoromethyl)phenyl]-3-[(1R,2R)-2-[[3,5-bis(trifluoromethyl)phenyl]carbamothioylamino]cyclohexyl]thiourea",FC(F)(F)c1cc(NC(=S)N[C@@H]2CCCC[C@H]2NC(=S)Nc2cc(C(F)(F)F)cc(C(F)(F)F)c2)cc(C(F)(F)F)c1,Acetone,CC(C)=O,4-methylbenzenesulfonic acid,Cc1ccc(S(=O)(=O)O)cc1,
+,,"(2S)-N-benzyl-2-[[3,5-bis(trifluoromethyl)phenyl]carbamothioylamino]-N,3,3-trimethylbutanamide",CN(Cc1ccccc1)C(=O)[C@@H](NC(=S)Nc1cc(C(F)(F)F)cc(C(F)(F)F)c1)C(C)(C)C,DMA,CC(=O)N(C)C,4-nitrobenzoic acid,O=C(O)c1ccc([N+](=O)[O-])cc1,
+,,"1-[(1S,2S)-2-[[3,5-bis(trifluoromethyl)phenyl]sulfonylamino]-1,2-diphenylethyl]-3-[(1R,2R)-2-(dimethylamino)cyclohexyl]thiourea",CN(C)[C@@H]1CCCC[C@H]1NC(=S)N[C@@H](c1ccccc1)[C@@H](NS(=O)(=O)c1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1ccccc1,DMF,CN(C)C=O,4-nitrophenol,O=[N+]([O-])c1ccc(O)cc1,
+,,"1-[(1R,2R)-2-(13-azapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaen-13-yl)-1,2-diphenylethyl]-3-[3,5-bis(trifluoromethyl)phenyl]thiourea",FC(F)(F)c1cc(NC(=S)N[C@H](c2ccccc2)[C@@H](c2ccccc2)N2Cc3ccc4ccccc4c3-c3c(ccc4ccccc34)C2)cc(C(F)(F)F)c1,NMP,CN1CCCC1=O,4-methylphenol,Cc1ccc(O)cc1,
+,,"3-[[(1S,2S)-2-(13-azapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaen-13-yl)cyclohexyl]amino]-4-[[3,5-bis(trifluoromethyl)phenyl]methylamino]cyclobut-3-ene-1,2-dione",O=c1c(NCc2cc(C(F)(F)F)cc(C(F)(F)F)c2)c(N[C@H]2CCCC[C@@H]2N2Cc3ccc4ccccc4c3-c3c(ccc4ccccc34)C2)c1=O,EA,CCOC(C)=O,phenol,Oc1ccccc1,
+,,"3-[3,5-bis(trifluoromethyl)anilino]-4-[[(1R,2R)-1,2-diphenyl-2-piperidin-1-ylethyl]amino]cyclobut-3-ene-1,2-dione",O=c1c(Nc2cc(C(F)(F)F)cc(C(F)(F)F)c2)c(N[C@H](c2ccccc2)[C@@H](c2ccccc2)N2CCCCC2)c1=O,MeCN,CC#N,4-chlorophenol,Oc1ccc(Cl)cc1,
+,,"3-[[(1S,2S)-2-aminocyclohexyl]amino]-4-[3,5-bis(trifluoromethyl)anilino]cyclobut-3-ene-1,2-dione",N[C@H]1CCCC[C@@H]1Nc1c(Nc2cc(C(F)(F)F)cc(C(F)(F)F)c2)c(=O)c1=O,PhCN,N#Cc1ccccc1,MES,O=S(=O)(O)CCN1CCOCC1,
+,,"3-[[3,5-bis(trifluoromethyl)phenyl]methylamino]-4-[[(S)-[(2S,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methyl]amino]cyclobut-3-ene-1,2-dione",C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](Nc1c(NCc2cc(C(F)(F)F)cc(C(F)(F)F)c2)c(=O)c1=O)c1ccnc2ccc(OC)cc12,MeOH,CO,PIPES,O=S(=O)(O)CCN1CCN(CCS(=O)(=O)O)CC1,
+,,"13-hydroxy-10,16-bis[2,4,6-tri(propan-2-yl)phenyl]-12,14-dioxa-13lambda5-phosphapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaene 13-oxide",OP1(OC2=[C@]([C@]3=C(C(C)C)C=C(C(C)C)C=C3C(C)C)C=C(C=CC=C4)C4=[C@]2[C@]5=C(C=CC=C6)C6=CC(C7=C(C(C)C)C=C(C(C)C)C=C7C(C)C)=C5O1)=O,EtOH,CCO,NaH2PO3,[Na+].[O-]P(O)O,
+,,"10,16-bis[3,5-bis(trifluoromethyl)phenyl]-13-hydroxy-12,14-dioxa-13lambda5-phosphapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaene 13-oxide",O=P1(O)Oc2c(-c3cc(C(F)(F)F)cc(C(F)(F)F)c3)cc3ccccc3c2-c2c(c(-c3cc(C(F)(F)F)cc(C(F)(F)F)c3)cc3ccccc23)O1,DCM,ClCCl,Na2HCit,O=C([O-])CC(O)(CC(=O)O)C(=O)[O-].[Na+].[Na+],
+,,"10,16-di(anthracen-9-yl)-13-hydroxy-12,14-dioxa-13lambda5-phosphapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(23),2,8,10,15,17-hexaene 13-oxide",O=[P@]1(O)OC2=C(C3=C(CCCC4)C4=CC(C5=C(C=CC=C6)C6=CC7=C5C=CC=C7)=C3O1)C8=C(CCCC8)C=[C@]2[C@]9=C(C=CC=C%10)C%10=CC%11=C9C=CC=C%11,DCE,ClCCCl,NaH2PO4,O=P([O-])(O)O.[Na+],
+,,"N-[10,16-di(anthracen-9-yl)-13-oxido-12,14-dioxa-13-phosphoniapentacyclo[13.8.0.02,11.03,8.018,23]tricosa-1(15),2(11),3,5,7,9,16,18,20,22-decaen-13-yl]-4-methylbenzenesulfonamide",O=P1(NS(C2=CC=C(C)C=C2)(=O)=O)OC3=C(C4=C(O1)C(C5=C(C=CC=C6)C6=CC7=C5C=CC=C7)=CC8=C4C=CC=C8)C9=C(C=CC=C9)C=[C@@]3[C@@]%10=C%11C(C=CC=C%11)=CC%12=C%10C=CC=C%12,n-Hexane,CCCCCC,MOPS,O=S(=O)(O)CCCN1CCOCC1,
+,,,,n-Pentane,CCCCC,HEPES,O=S(=O)(O)CCN1CCN(CCO)CC1,
+,,,,Et2O,COC,TES,O=S(=O)(O)CCNC(CO)(CO)CO,
+,,,,n-PrOH,CCCO,NaHSO3,O=S([O-])O.[Na+],
+,,,,i-PrOH,CC(C)O,Na2AMP,Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])[O-])[C@@H](O)[C@H]1O.[Na+].[Na+],
+,,,,HFIP,OC(C(F)(F)F)C(F)(F)F,ImH,[Cl-].c1c[nH+]c[nH]1,
+,,,,t-BuOH,CC(C)(C)O,,,
+,,,,CHCl3,ClC(Cl)Cl,,,
+,,,,CCl4,ClC(Cl)(Cl)Cl,,,
+,,,,Py,c1ccncc1,,,
+,,,,DMSO,CS(C)=O,,,
+,,,,xylenes,Cc1cccc(C)c1,,,

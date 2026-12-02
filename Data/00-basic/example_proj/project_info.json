@@ -1,0 +1,12 @@
+{
+    "dataset_type": "wet",
+    "target": [
+        "Yield"
+    ],
+    "column_mapping": {
+        "Catalyst": "Catalyst_SMILES",
+        "Aux_catalyst": "Aux_catalyst_SMILES",
+        "Solvent": "Solvent_SMILES",
+        "Acid": "Acid_SMILES"
+    }
+}

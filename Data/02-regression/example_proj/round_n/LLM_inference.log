@@ -1,0 +1,14 @@
+INFO:root:Base Model Path: /mnt/shared-storage-user/yezihao/H200-share/models/share/step1_llama3_8b_0916_yearly_pistachio_ep3
+INFO:root:SFT Model Path: /mnt/shared-storage-user/yezihao/H200-yzh/ChemBOSS_Wetlab/Data/02-regression/FD_v2/round_2_select/saved_lora
+INFO:root:Inference Result Path: /mnt/shared-storage-user/yezihao/H200-yzh/ChemBOSS_Wetlab/Data/02-regression/FD_v2/round_2_select/saved_inference
+INFO:root:num of targets: 1
+INFO:root:Model Method: pretrain
+INFO:root:local_rank: 0; World_size: 1
+INFO:root:[Rank 0] Starting inference on Device: cuda
+INFO:root:Model load_by_torch
+INFO:root:Model loaded
+INFO:root:Distributed model is already on correct device
+INFO:root:Dataset loaded
+INFO:root:Saving embeddings and predictions...
+INFO:root:单目标评估 - MSE: 199.2198, R²: 0.0000
+INFO:root:预测结果已保存为CSV: /mnt/shared-storage-user/yezihao/H200-yzh/ChemBOSS_Wetlab/Data/02-regression/FD_v2/round_2_select/saved_inference/pretrain_predictions.csv
